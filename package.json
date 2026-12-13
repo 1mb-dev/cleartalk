@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "dexie": "^4.4.7",
-    "preact": "^11.2.0",
+    "preact": "^11.3.0",
     "wouter": "^3.13.0"
   },
   "devDependencies": {
