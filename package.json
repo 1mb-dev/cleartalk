@@ -28,7 +28,7 @@
     "wouter": "^3.13.0"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.13.0",
+    "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.66.0",
     "@preact/preset-vite": "^2.10.6",
     "@types/node": "^24.19.5",
